@@ -1,6 +1,6 @@
 [
   {
-    "generated_at": "2026-12-04T07:35:12.527171+00:00",
+    "generated_at": "2026-12-04T20:27:09.068052+00:00",
     "place": {
       "name": "Hyderabad",
       "lat": 17.360589,
@@ -11,398 +11,366 @@
     },
     "radius_km": 600.0,
     "weather": {
-      "temp_c": 29.3,
-      "wind_kmh": 0.4,
+      "temp_c": 21.9,
+      "wind_kmh": 6.4,
       "precip_mm": 0.0,
-      "weather_code": 3,
-      "weather_text": "overcast",
+      "weather_code": 0,
+      "weather_text": "clear",
       "next_6h_precip_mm": 0.0,
       "timezone": "Asia/Kolkata",
-      "is_day": true
+      "is_day": false
     },
     "quakes": [],
     "flights": [
       {
-        "icao24": "801615",
-        "callsign": "AXB1023",
+        "icao24": "80163d",
+        "callsign": "IGO147",
         "origin_country": "India",
-        "lat": 20.2511,
-        "lon": 75.1602,
-        "altitude_m": 11277.6,
-        "velocity_ms": 253.33
+        "lat": 12.1786,
+        "lon": 75.7609,
+        "altitude_m": 10660.38,
+        "velocity_ms": 217.94
       },
       {
-        "icao24": "80161a",
-        "callsign": "IGO133",
+        "icao24": "801616",
+        "callsign": "IGO1473",
         "origin_country": "India",
-        "lat": 19.6942,
-        "lon": 73.1058,
-        "altitude_m": 9814.56,
-        "velocity_ms": 212.44
+        "lat": 12.2211,
+        "lon": 75.3381,
+        "altitude_m": 7650.48,
+        "velocity_ms": 218.44
       },
       {
-        "icao24": "801689",
-        "callsign": "AXB2097",
+        "icao24": "80167b",
+        "callsign": "AIC2DF",
         "origin_country": "India",
-        "lat": 13.4843,
-        "lon": 77.7411,
-        "altitude_m": 3535.68,
-        "velocity_ms": 156.46
+        "lat": 19.0893,
+        "lon": 72.9085,
+        "altitude_m": 182.88,
+        "velocity_ms": 72.03
       },
       {
-        "icao24": "801662",
-        "callsign": "IGO586",
+        "icao24": "801672",
+        "callsign": "AIC2JM",
         "origin_country": "India",
-        "lat": 19.6057,
-        "lon": 73.4727,
-        "altitude_m": 11582.4,
-        "velocity_ms": 218.25
+        "lat": 19.547,
+        "lon": 74.2686,
+        "altitude_m": 7688.58,
+        "velocity_ms": 185.48
       },
       {
-        "icao24": "8014b4",
-        "callsign": "IGO6209",
+        "icao24": "801605",
+        "callsign": "AXB1258",
         "origin_country": "India",
-        "lat": 13.3064,
-        "lon": 78.0191,
-        "altitude_m": 4069.08,
-        "velocity_ms": 200.65
-      },
-      {
-        "icao24": "8014f3",
-        "callsign": "AXB1673",
-        "origin_country": "India",
-        "lat": 18.5882,
-        "lon": 73.8489,
-        "altitude_m": 868.68,
-        "velocity_ms": 71.66
-      },
-      {
-        "icao24": "8014bc",
-        "callsign": "IGO876",
-        "origin_country": "India",
-        "lat": 14.5014,
-        "lon": 77.9508,
-        "altitude_m": 10965.18,
-        "velocity_ms": 232.95
-      },
-      {
-        "icao24": "8014d9",
-        "callsign": "IGO89TC",
-        "origin_country": "India",
-        "lat": 15.0697,
-        "lon": 79.8388,
-        "altitude_m": 9448.8,
-        "velocity_ms": 244.41
+        "lat": 19.9738,
+        "lon": 75.429,
+        "altitude_m": 10462.26,
+        "velocity_ms": 228.62
       },
       {
         "icao24": "801603",
-        "callsign": "AIC8TL",
-        "origin_country": "India",
-        "lat": 16.0899,
-        "lon": 79.1497,
-        "altitude_m": 10363.2,
-        "velocity_ms": 220.75
-      },
-      {
-        "icao24": "80174a",
-        "callsign": "IGO6431",
-        "origin_country": "India",
-        "lat": 18.7716,
-        "lon": 73.5444,
-        "altitude_m": 5410.2,
-        "velocity_ms": 190.4
-      },
-      {
-        "icao24": "801788",
-        "callsign": "IGO2335",
-        "origin_country": "India",
-        "lat": 13.8426,
-        "lon": 79.885,
-        "altitude_m": 6713.22,
-        "velocity_ms": 202.05
-      },
-      {
-        "icao24": "801798",
-        "callsign": "IGO1214",
-        "origin_country": "India",
-        "lat": 13.2681,
-        "lon": 77.4803,
-        "altitude_m": 2377.44,
-        "velocity_ms": 110.25
-      },
-      {
-        "icao24": "8015bc",
-        "callsign": "IGO915F",
-        "origin_country": "India",
-        "lat": 13.7045,
-        "lon": 77.6917,
-        "altitude_m": 4869.18,
-        "velocity_ms": 189.9
-      },
-      {
-        "icao24": "8015c9",
-        "callsign": "IGO6653",
-        "origin_country": "India",
-        "lat": 14.0532,
-        "lon": 76.1829,
-        "altitude_m": 10363.2,
-        "velocity_ms": 218.5
-      },
-      {
-        "icao24": "8015d2",
-        "callsign": "IGO2JY",
-        "origin_country": "India",
-        "lat": 12.8934,
-        "lon": 79.794,
-        "altitude_m": 1813.56,
-        "velocity_ms": 86.89
-      },
-      {
-        "icao24": "8015e6",
-        "callsign": "IGO6634",
-        "origin_country": "India",
-        "lat": 13.2074,
-        "lon": 77.6572,
-        "altitude_m": 1051.56,
-        "velocity_ms": 78.2
-      },
-      {
-        "icao24": "8015ed",
-        "callsign": "IGO1178",
-        "origin_country": "India",
-        "lat": 12.8942,
-        "lon": 79.9136,
-        "altitude_m": 990.6,
-        "velocity_ms": 104.9
-      },
-      {
-        "icao24": "80189b",
-        "callsign": "GOA6002",
-        "origin_country": "India",
-        "lat": 18.6143,
-        "lon": 73.2811,
-        "altitude_m": 3025.14,
-        "velocity_ms": 141.59
-      },
-      {
-        "icao24": "8016af",
-        "callsign": "AXB1971",
-        "origin_country": "India",
-        "lat": 13.7454,
-        "lon": 77.5884,
-        "altitude_m": 5372.1,
-        "velocity_ms": 179.05
-      },
-      {
-        "icao24": "8016c9",
-        "callsign": "AXB2051",
-        "origin_country": "India",
-        "lat": 14.8578,
-        "lon": 78.2983,
-        "altitude_m": 11148.06,
-        "velocity_ms": 225.99
-      },
-      {
-        "icao24": "8016cb",
-        "callsign": "AXB1244",
-        "origin_country": "India",
-        "lat": 13.3112,
-        "lon": 77.6194,
-        "altitude_m": 3284.22,
-        "velocity_ms": 128.61
-      },
-      {
-        "icao24": "8016cc",
-        "callsign": "AXB132V",
-        "origin_country": "India",
-        "lat": 19.8057,
-        "lon": 75.2527,
-        "altitude_m": 10187.94,
-        "velocity_ms": 210.95
-      },
-      {
-        "icao24": "8018ae",
-        "callsign": "VTGPS",
-        "origin_country": "India",
-        "lat": 13.5352,
-        "lon": 76.9375,
-        "altitude_m": 8839.2,
-        "velocity_ms": 201.26
-      },
-      {
-        "icao24": "8017e4",
-        "callsign": "IGO569C",
-        "origin_country": "India",
-        "lat": 18.6749,
-        "lon": 73.7133,
-        "altitude_m": 8435.34,
-        "velocity_ms": 237.48
-      },
-      {
-        "icao24": "8017f3",
-        "callsign": "IGO5214",
-        "origin_country": "India",
-        "lat": 18.9126,
-        "lon": 73.4036,
-        "altitude_m": 3352.8,
-        "velocity_ms": 131.83
-      },
-      {
-        "icao24": "801920",
-        "callsign": "IGO434",
-        "origin_country": "India",
-        "lat": 13.1262,
-        "lon": 80.2138,
-        "altitude_m": 2956.56,
-        "velocity_ms": 153.79
-      },
-      {
-        "icao24": "4bb0f5",
-        "callsign": "THY209",
-        "origin_country": "Turkey",
-        "lat": 14.4029,
-        "lon": 80.034,
-        "altitude_m": 11582.4,
-        "velocity_ms": 243.42
-      },
-      {
-        "icao24": "780a3e",
-        "callsign": "CPA3407",
-        "origin_country": "China",
-        "lat": 18.7718,
-        "lon": 73.0906,
-        "altitude_m": 3566.16,
-        "velocity_ms": 174.99
-      },
-      {
-        "icao24": "781ec1",
-        "callsign": "CSC9035",
-        "origin_country": "China",
-        "lat": 19.0017,
-        "lon": 73.4041,
-        "altitude_m": 1752.6,
-        "velocity_ms": 115.67
-      },
-      {
-        "icao24": "896748",
-        "callsign": "ABY700",
-        "origin_country": "United Arab Emirates",
-        "lat": 14.8835,
-        "lon": 79.0688,
-        "altitude_m": 10347.96,
-        "velocity_ms": 225.01
-      },
-      {
-        "icao24": "801405",
-        "callsign": "IGO667H",
-        "origin_country": "India",
-        "lat": 12.9653,
-        "lon": 80.1028,
-        "altitude_m": 9441.18,
-        "velocity_ms": 68.88
-      },
-      {
-        "icao24": "801415",
-        "callsign": "IGO7501",
-        "origin_country": "India",
-        "lat": 13.6335,
-        "lon": 80.339,
-        "altitude_m": 4572.0,
-        "velocity_ms": 129.15
-      },
-      {
-        "icao24": "801445",
-        "callsign": "IGO265",
-        "origin_country": "India",
-        "lat": 12.1916,
-        "lon": 78.7944,
-        "altitude_m": 9342.12,
-        "velocity_ms": 232.15
-      },
-      {
-        "icao24": "801458",
-        "callsign": "IGO6083",
-        "origin_country": "India",
-        "lat": 20.1769,
-        "lon": 75.168,
-        "altitude_m": 10668.0,
-        "velocity_ms": 244.95
-      },
-      {
-        "icao24": "801435",
-        "callsign": "AXB1508",
-        "origin_country": "India",
-        "lat": 18.3166,
-        "lon": 73.0955,
-        "altitude_m": 8290.56,
-        "velocity_ms": 222.25
-      },
-      {
-        "icao24": "80141f",
-        "callsign": "IGO6345",
-        "origin_country": "India",
-        "lat": 18.6039,
-        "lon": 72.9965,
-        "altitude_m": 10058.4,
-        "velocity_ms": 235.45
-      },
-      {
-        "icao24": "801493",
-        "callsign": "AXB2892",
-        "origin_country": "India",
-        "lat": 14.1825,
-        "lon": 77.8464,
-        "altitude_m": 8359.14,
-        "velocity_ms": 193.92
-      },
-      {
-        "icao24": "80145b",
-        "callsign": "IGO196",
-        "origin_country": "India",
-        "lat": 14.0329,
-        "lon": 77.7874,
-        "altitude_m": 6995.16,
-        "velocity_ms": 202.27
-      },
-      {
-        "icao24": "801508",
-        "callsign": "AKJ483P",
+        "callsign": "AIC9HT",
         "origin_country": "India",
         "lat": 19.0893,
-        "lon": 72.9073,
-        "altitude_m": 144.78,
-        "velocity_ms": 78.73
+        "lon": 72.905,
+        "altitude_m": 175.26,
+        "velocity_ms": 72.55
       },
       {
-        "icao24": "80152c",
-        "callsign": "IGO6546",
+        "icao24": "8015e4",
+        "callsign": "IGO1322",
         "origin_country": "India",
-        "lat": 13.6098,
-        "lon": 77.2078,
-        "altitude_m": 3672.84,
-        "velocity_ms": 161.05
+        "lat": 13.6253,
+        "lon": 79.1058,
+        "altitude_m": 7292.34,
+        "velocity_ms": 238.32
+      },
+      {
+        "icao24": "8960f0",
+        "callsign": "UAE353",
+        "origin_country": "United Arab Emirates",
+        "lat": 14.0476,
+        "lon": 80.7396,
+        "altitude_m": 11582.4,
+        "velocity_ms": 253.35
+      },
+      {
+        "icao24": "801986",
+        "callsign": "IGO871",
+        "origin_country": "India",
+        "lat": 13.3697,
+        "lon": 77.4668,
+        "altitude_m": 2796.54,
+        "velocity_ms": 129.42
+      },
+      {
+        "icao24": "801913",
+        "callsign": "IGO26C",
+        "origin_country": "India",
+        "lat": 19.0896,
+        "lon": 72.9271,
+        "altitude_m": 297.18,
+        "velocity_ms": 72.03
+      },
+      {
+        "icao24": "896310",
+        "callsign": "UAE314",
+        "origin_country": "United Arab Emirates",
+        "lat": 14.6158,
+        "lon": 78.0948,
+        "altitude_m": 10668.0,
+        "velocity_ms": 254.31
+      },
+      {
+        "icao24": "89656e",
+        "callsign": "ETD73G",
+        "origin_country": "United Arab Emirates",
+        "lat": 13.2654,
+        "lon": 77.0902,
+        "altitude_m": 11879.58,
+        "velocity_ms": 263.59
+      },
+      {
+        "icao24": "89653d",
+        "callsign": "unknown",
+        "origin_country": "United Arab Emirates",
+        "lat": 18.8973,
+        "lon": 73.1408,
+        "altitude_m": 3070.86,
+        "velocity_ms": 148.13
+      },
+      {
+        "icao24": "750201",
+        "callsign": "MAS193",
+        "origin_country": "Malaysia",
+        "lat": 12.846,
+        "lon": 81.682,
+        "altitude_m": 10668.0,
+        "velocity_ms": 242.43
+      },
+      {
+        "icao24": "750255",
+        "callsign": "MAS156D",
+        "origin_country": "Malaysia",
+        "lat": 13.1598,
+        "lon": 77.2893,
+        "altitude_m": 10972.8,
+        "velocity_ms": 244.25
+      },
+      {
+        "icao24": "896758",
+        "callsign": "ETD1X7",
+        "origin_country": "United Arab Emirates",
+        "lat": 14.645,
+        "lon": 74.6118,
+        "altitude_m": 10675.62,
+        "velocity_ms": 244.87
+      },
+      {
+        "icao24": "06a37c",
+        "callsign": "QTR841",
+        "origin_country": "Qatar",
+        "lat": 14.6161,
+        "lon": 77.221,
+        "altitude_m": 10972.8,
+        "velocity_ms": 245.94
+      },
+      {
+        "icao24": "06a2b2",
+        "callsign": "QTR95F",
+        "origin_country": "Qatar",
+        "lat": 14.8396,
+        "lon": 76.5995,
+        "altitude_m": 10668.0,
+        "velocity_ms": 259.76
+      },
+      {
+        "icao24": "06a078",
+        "callsign": "QTR572",
+        "origin_country": "Qatar",
+        "lat": 14.9347,
+        "lon": 76.3127,
+        "altitude_m": 11033.76,
+        "velocity_ms": 254.21
+      },
+      {
+        "icao24": "801408",
+        "callsign": "AIC9MR",
+        "origin_country": "India",
+        "lat": 12.6099,
+        "lon": 75.4394,
+        "altitude_m": 11369.04,
+        "velocity_ms": 231.85
+      },
+      {
+        "icao24": "801532",
+        "callsign": "IGO2447",
+        "origin_country": "India",
+        "lat": 19.5808,
+        "lon": 75.8091,
+        "altitude_m": 10668.0,
+        "velocity_ms": 261.39
+      },
+      {
+        "icao24": "8850ae",
+        "callsign": "THA338",
+        "origin_country": "Thailand",
+        "lat": 13.0546,
+        "lon": 81.7183,
+        "altitude_m": 9212.58,
+        "velocity_ms": 221.56
+      },
+      {
+        "icao24": "8850b7",
+        "callsign": "THA326",
+        "origin_country": "Thailand",
+        "lat": 13.1222,
+        "lon": 78.3438,
+        "altitude_m": 5280.66,
+        "velocity_ms": 205.42
+      },
+      {
+        "icao24": "80156d",
+        "callsign": "IGO6539",
+        "origin_country": "India",
+        "lat": 12.9744,
+        "lon": 80.1271,
+        "altitude_m": 182.88,
+        "velocity_ms": 74.24
+      },
+      {
+        "icao24": "8013fd",
+        "callsign": "IGO373",
+        "origin_country": "India",
+        "lat": 13.3071,
+        "lon": 77.492,
+        "altitude_m": 1790.7,
+        "velocity_ms": 108.69
+      },
+      {
+        "icao24": "8013ed",
+        "callsign": "AIC2105",
+        "origin_country": "India",
+        "lat": 13.819,
+        "lon": 81.2062,
+        "altitude_m": 10058.4,
+        "velocity_ms": 249.62
+      },
+      {
+        "icao24": "04c045",
+        "callsign": "KQA202",
+        "origin_country": "Kenya",
+        "lat": 19.0893,
+        "lon": 72.9061,
+        "altitude_m": 167.64,
+        "velocity_ms": 82.83
+      },
+      {
+        "icao24": "7105ad",
+        "callsign": "SVA871",
+        "origin_country": "Saudi Arabia",
+        "lat": 20.0026,
+        "lon": 74.638,
+        "altitude_m": 11582.4,
+        "velocity_ms": 230.44
+      },
+      {
+        "icao24": "770453",
+        "callsign": "ALK191",
+        "origin_country": "Sri Lanka",
+        "lat": 15.488,
+        "lon": 79.2964,
+        "altitude_m": 10972.8,
+        "velocity_ms": 234.48
+      },
+      {
+        "icao24": "70c0f7",
+        "callsign": "OMA821",
+        "origin_country": "Oman",
+        "lat": 13.6384,
+        "lon": 81.4997,
+        "altitude_m": 11277.6,
+        "velocity_ms": 235.59
+      },
+      {
+        "icao24": "888192",
+        "callsign": "VJC1802",
+        "origin_country": "Viet Nam",
+        "lat": 14.8115,
+        "lon": 79.3279,
+        "altitude_m": 8702.04,
+        "velocity_ms": 232.85
+      },
+      {
+        "icao24": "706065",
+        "callsign": "KAC353",
+        "origin_country": "Kuwait",
+        "lat": 15.3768,
+        "lon": 75.8094,
+        "altitude_m": 10660.38,
+        "velocity_ms": 236.82
+      },
+      {
+        "icao24": "706131",
+        "callsign": "JZR551",
+        "origin_country": "Kuwait",
+        "lat": 13.86,
+        "lon": 75.0718,
+        "altitude_m": 11277.6,
+        "velocity_ms": 234.75
+      },
+      {
+        "icao24": "aad5f0",
+        "callsign": "NCR8808",
+        "origin_country": "United States",
+        "lat": 12.3662,
+        "lon": 78.9795,
+        "altitude_m": 10363.2,
+        "velocity_ms": 258.27
+      },
+      {
+        "icao24": "800b44",
+        "callsign": "AXB2681",
+        "origin_country": "India",
+        "lat": 13.5018,
+        "lon": 77.2536,
+        "altitude_m": 2804.16,
+        "velocity_ms": 154.88
       }
     ],
     "iss": {
-      "lat": 45.489037951429,
-      "lon": 117.98103773469,
-      "altitude_km": 417.46365452532,
-      "timestamp": "2026-12-04T07:35:12+00:00",
-      "distance_km": 4803.0
+      "lat": -35.554485008682,
+      "lon": 9.2707199498818,
+      "altitude_km": 432.03158257863,
+      "timestamp": "2026-12-04T20:27:08+00:00",
+      "distance_km": 9355.3
     },
     "disasters": [
       {
-        "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+        "title": "Tropical Cyclone Bertrand",
         "status": "open",
         "countries": [
-          "Wildfires"
+          "Severe Storms"
         ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26467",
-        "date": "2026-11-12T11:59:00Z",
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+        "date": "2026-12-04T06:00:00Z",
         "in_country": false,
-        "lat": 48.402056,
-        "lon": -117.533129,
-        "distance_km": 12532.0
+        "lat": -5.4,
+        "lon": 87.8,
+        "distance_km": 2730.3
+      },
+      {
+        "title": "Tropical Cyclone Xavier",
+        "status": "open",
+        "countries": [
+          "Severe Storms"
+        ],
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+        "date": "2026-12-04T12:00:00Z",
+        "in_country": false,
+        "lat": -11.2,
+        "lon": 171.5,
+        "distance_km": 10693.0
       },
       {
         "title": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
@@ -416,6 +384,19 @@
         "lat": 47.122717,
         "lon": -114.752017,
         "distance_km": 12723.8
+      },
+      {
+        "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+        "status": "open",
+        "countries": [
+          "Wildfires"
+        ],
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
+        "date": "2026-12-01T10:16:00Z",
+        "in_country": false,
+        "lat": 42.936235,
+        "lon": -118.710841,
+        "distance_km": 13083.8
       },
       {
         "title": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
@@ -468,32 +449,6 @@
         "lat": 38.313617,
         "lon": -79.791367,
         "distance_km": 13422.1
-      },
-      {
-        "title": "Wildfire White Oak Flat, Alleghany, Virginia",
-        "status": "open",
-        "countries": [
-          "Wildfires"
-        ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26662",
-        "date": "2026-11-20T13:16:00Z",
-        "in_country": false,
-        "lat": 37.8422,
-        "lon": -79.862117,
-        "distance_km": 13472.4
-      },
-      {
-        "title": "Prescribed Fire STEELY MILL RX, El Dorado, California",
-        "status": "open",
-        "countries": [
-          "Wildfires"
-        ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26573",
-        "date": "2026-11-16T11:32:00Z",
-        "in_country": false,
-        "lat": 38.619383,
-        "lon": -120.50025,
-        "distance_km": 13483.8
       }
     ],
     "risk": {
@@ -510,12 +465,12 @@
         "detail": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India"
       },
       {
-        "name": "usgs",
+        "name": "open-meteo",
         "ok": true,
         "detail": "ok"
       },
       {
-        "name": "open-meteo",
+        "name": "usgs",
         "ok": true,
         "detail": "ok"
       },
@@ -537,7 +492,7 @@
     ]
   },
   {
-    "generated_at": "2026-12-04T07:35:13.345302+00:00",
+    "generated_at": "2026-12-04T20:27:10.144650+00:00",
     "place": {
       "name": "Tokyo",
       "lat": 35.6768601,
@@ -548,8 +503,8 @@
     },
     "radius_km": 600.0,
     "weather": {
-      "temp_c": 14.3,
-      "wind_kmh": 8.6,
+      "temp_c": 6.7,
+      "wind_kmh": 4.3,
       "precip_mm": 0.0,
       "weather_code": 0,
       "weather_text": "clear",
@@ -560,386 +515,363 @@
     "quakes": [],
     "flights": [
       {
-        "icao24": "851914",
-        "callsign": "JAL482",
-        "origin_country": "Japan",
-        "lat": 35.6411,
-        "lon": 140.1977,
-        "altitude_m": 2697.48,
-        "velocity_ms": 132.43
+        "icao24": "8852e7",
+        "callsign": "THA640",
+        "origin_country": "Thailand",
+        "lat": 33.2408,
+        "lon": 137.9182,
+        "altitude_m": 11887.2,
+        "velocity_ms": 291.69
       },
       {
-        "icao24": "ac498c",
-        "callsign": "FDX5324",
+        "icao24": "84715c",
+        "callsign": "JJP40",
+        "origin_country": "Japan",
+        "lat": 33.093,
+        "lon": 137.6331,
+        "altitude_m": 11277.6,
+        "velocity_ms": 259.85
+      },
+      {
+        "icao24": "780a6e",
+        "callsign": "CPA3272",
+        "origin_country": "China",
+        "lat": 37.565,
+        "lon": 142.1159,
+        "altitude_m": 9448.8,
+        "velocity_ms": 276.6
+      },
+      {
+        "icao24": "841ebc",
+        "callsign": "JJP36",
+        "origin_country": "Japan",
+        "lat": 33.7635,
+        "lon": 138.9361,
+        "altitude_m": 11277.6,
+        "velocity_ms": 261.87
+      },
+      {
+        "icao24": "780aa8",
+        "callsign": "CPA081",
+        "origin_country": "China",
+        "lat": 36.8544,
+        "lon": 134.5061,
+        "altitude_m": 11582.4,
+        "velocity_ms": 211.37
+      },
+      {
+        "icao24": "780aec",
+        "callsign": "CSG2535",
+        "origin_country": "China",
+        "lat": 37.8736,
+        "lon": 140.9696,
+        "altitude_m": 9448.8,
+        "velocity_ms": 282.82
+      },
+      {
+        "icao24": "872720",
+        "callsign": "ANA850",
+        "origin_country": "Japan",
+        "lat": 33.8524,
+        "lon": 138.4044,
+        "altitude_m": 9067.8,
+        "velocity_ms": 267.03
+      },
+      {
+        "icao24": "7c5326",
+        "callsign": "QFA25",
+        "origin_country": "Australia",
+        "lat": 34.5537,
+        "lon": 139.9439,
+        "altitude_m": 3581.4,
+        "velocity_ms": 163.4
+      },
+      {
+        "icao24": "899040",
+        "callsign": "EVA017",
+        "origin_country": "Taiwan",
+        "lat": 34.5809,
+        "lon": 134.5547,
+        "altitude_m": 10972.8,
+        "velocity_ms": 214.76
+      },
+      {
+        "icao24": "780218",
+        "callsign": "CPA006",
+        "origin_country": "China",
+        "lat": 33.0996,
+        "lon": 135.7278,
+        "altitude_m": 11277.6,
+        "velocity_ms": 288.16
+      },
+      {
+        "icao24": "780237",
+        "callsign": "CPA524",
+        "origin_country": "China",
+        "lat": 33.1004,
+        "lon": 135.7365,
+        "altitude_m": 11887.2,
+        "velocity_ms": 292.31
+      },
+      {
+        "icao24": "86ef62",
+        "callsign": "ANA8428",
+        "origin_country": "Japan",
+        "lat": 36.9888,
+        "lon": 139.6042,
+        "altitude_m": 9448.8,
+        "velocity_ms": 255.17
+      },
+      {
+        "icao24": "86dc60",
+        "callsign": "SJO445",
+        "origin_country": "Japan",
+        "lat": 35.0167,
+        "lon": 138.9333,
+        "altitude_m": 8397.24,
+        "velocity_ms": 182.65
+      },
+      {
+        "icao24": "aba800",
+        "callsign": "GTI537",
         "origin_country": "United States",
-        "lat": 35.7679,
-        "lon": 140.3977,
-        "altitude_m": 4846.32,
-        "velocity_ms": 4.37
-      },
-      {
-        "icao24": "87457e",
-        "callsign": "ANA258",
-        "origin_country": "Japan",
-        "lat": 34.5264,
-        "lon": 137.1913,
-        "altitude_m": 11269.98,
-        "velocity_ms": 315.76
-      },
-      {
-        "icao24": "86ced2",
-        "callsign": "ANA852",
-        "origin_country": "Japan",
-        "lat": 34.0207,
-        "lon": 138.7279,
-        "altitude_m": 7871.46,
-        "velocity_ms": 236.37
-      },
-      {
-        "icao24": "86cec5",
-        "callsign": "SNJ18",
-        "origin_country": "Japan",
-        "lat": 34.814,
-        "lon": 139.0955,
-        "altitude_m": 6195.06,
-        "velocity_ms": 243.06
-      },
-      {
-        "icao24": "847114",
-        "callsign": "FDA356",
-        "origin_country": "Japan",
-        "lat": 38.0695,
-        "lon": 139.7359,
+        "lat": 38.0871,
+        "lon": 139.0339,
         "altitude_m": 10363.2,
-        "velocity_ms": 193.16
+        "velocity_ms": 213.04
       },
       {
-        "icao24": "873312",
-        "callsign": "ANA224",
-        "origin_country": "Japan",
-        "lat": 35.4808,
-        "lon": 134.3966,
-        "altitude_m": 12489.18,
-        "velocity_ms": 300.65
-      },
-      {
-        "icao24": "8638b0",
-        "callsign": "ANA1092",
-        "origin_country": "Japan",
-        "lat": 36.4384,
-        "lon": 136.4462,
-        "altitude_m": 10485.12,
-        "velocity_ms": 202.16
-      },
-      {
-        "icao24": "8518ae",
-        "callsign": "JAL542",
-        "origin_country": "Japan",
-        "lat": 36.8736,
-        "lon": 140.4247,
-        "altitude_m": 6332.22,
-        "velocity_ms": 190.11
-      },
-      {
-        "icao24": "a2cb12",
-        "callsign": "UAL152",
+        "icao24": "a25188",
+        "callsign": "GTI4536",
         "origin_country": "United States",
-        "lat": 37.2403,
-        "lon": 137.8541,
-        "altitude_m": 12192.0,
+        "lat": 36.4049,
+        "lon": 139.7225,
+        "altitude_m": 10058.4,
+        "velocity_ms": 268.7
+      },
+      {
+        "icao24": "868db5",
+        "callsign": "ANA8432",
+        "origin_country": "Japan",
+        "lat": 33.7318,
+        "lon": 138.2708,
+        "altitude_m": 10668.0,
+        "velocity_ms": 290.25
+      },
+      {
+        "icao24": "c88019",
+        "callsign": "FJI351",
+        "origin_country": "Fiji",
+        "lat": 33.8584,
+        "lon": 142.243,
+        "altitude_m": 11285.22,
         "velocity_ms": 209.4
       },
       {
-        "icao24": "781b2b",
-        "callsign": "HLF9836",
+        "icao24": "7bb133",
+        "callsign": "CDG2407",
         "origin_country": "China",
-        "lat": 37.9444,
-        "lon": 141.7421,
+        "lat": 34.3044,
+        "lon": 135.0218,
+        "altitude_m": 731.52,
+        "velocity_ms": 84.05
+      },
+      {
+        "icao24": "7bb130",
+        "callsign": "CDG2405",
+        "origin_country": "China",
+        "lat": 36.9219,
+        "lon": 140.7672,
+        "altitude_m": 4564.38,
+        "velocity_ms": 165.66
+      },
+      {
+        "icao24": "8622ae",
+        "callsign": "ANA968",
+        "origin_country": "Japan",
+        "lat": 34.0549,
+        "lon": 134.7222,
         "altitude_m": 11277.6,
-        "velocity_ms": 202.23
+        "velocity_ms": 277.31
       },
       {
-        "icao24": "682231",
-        "callsign": "MGL502",
-        "origin_country": "Mongolia",
-        "lat": 36.0125,
-        "lon": 137.5147,
-        "altitude_m": 10972.8,
-        "velocity_ms": 178.51
-      },
-      {
-        "icao24": "84d622",
-        "callsign": "SFJ25",
-        "origin_country": "Japan",
-        "lat": 34.1868,
-        "lon": 135.2351,
-        "altitude_m": 2735.58,
-        "velocity_ms": 127.17
-      },
-      {
-        "icao24": "682276",
-        "callsign": "MNG902",
-        "origin_country": "Mongolia",
-        "lat": 35.9141,
-        "lon": 136.1922,
-        "altitude_m": 11574.78,
-        "velocity_ms": 167.2
-      },
-      {
-        "icao24": "781c70",
-        "callsign": "CCA134",
+        "icao24": "789299",
+        "callsign": "HGB2886",
         "origin_country": "China",
-        "lat": 35.8716,
-        "lon": 134.2323,
-        "altitude_m": 9151.62,
-        "velocity_ms": 186.23
+        "lat": 35.0874,
+        "lon": 133.588,
+        "altitude_m": 10668.0,
+        "velocity_ms": 251.39
       },
       {
-        "icao24": "ac148f",
-        "callsign": "FDX19",
-        "origin_country": "United States",
-        "lat": 36.0468,
-        "lon": 134.8141,
-        "altitude_m": 11582.4,
-        "velocity_ms": 182.68
-      },
-      {
-        "icao24": "c038a7",
-        "callsign": "ACA029",
-        "origin_country": "Canada",
-        "lat": 37.1773,
-        "lon": 136.3843,
-        "altitude_m": 12192.0,
-        "velocity_ms": 191.54
-      },
-      {
-        "icao24": "780a89",
-        "callsign": "CPA885",
-        "origin_country": "China",
-        "lat": 33.5792,
-        "lon": 134.7302,
-        "altitude_m": 10363.2,
-        "velocity_ms": 205.42
-      },
-      {
-        "icao24": "781ce6",
-        "callsign": "CCA919",
-        "origin_country": "China",
-        "lat": 33.5167,
-        "lon": 135.1362,
-        "altitude_m": 11887.2,
-        "velocity_ms": 307.82
-      },
-      {
-        "icao24": "ae683a",
-        "callsign": "unknown",
-        "origin_country": "United States",
-        "lat": 36.3389,
-        "lon": 139.7936,
-        "altitude_m": 2468.88,
-        "velocity_ms": 131.56
-      },
-      {
-        "icao24": "896476",
-        "callsign": "UAE318",
-        "origin_country": "United Arab Emirates",
-        "lat": 33.3023,
-        "lon": 133.1685,
-        "altitude_m": 11887.2,
-        "velocity_ms": 309.64
-      },
-      {
-        "icao24": "84c3fc",
-        "callsign": "JJP584",
+        "icao24": "86d8cc",
+        "callsign": "SJO411",
         "origin_country": "Japan",
-        "lat": 34.4386,
-        "lon": 136.6968,
-        "altitude_m": 1927.86,
-        "velocity_ms": 129.32
+        "lat": 36.3169,
+        "lon": 139.6118,
+        "altitude_m": 9296.4,
+        "velocity_ms": 225.89
       },
       {
-        "icao24": "841ff4",
-        "callsign": "JAL521",
+        "icao24": "84bb13",
+        "callsign": "APJ620",
         "origin_country": "Japan",
-        "lat": 40.2084,
-        "lon": 140.8356,
-        "altitude_m": 12496.8,
-        "velocity_ms": 247.79
-      },
-      {
-        "icao24": "840cd8",
-        "callsign": "JJP517",
-        "origin_country": "Japan",
-        "lat": 35.7085,
-        "lon": 140.4146,
-        "altitude_m": 685.8,
-        "velocity_ms": 113.39
-      },
-      {
-        "icao24": "847628",
-        "callsign": "JAL921",
-        "origin_country": "Japan",
-        "lat": 34.9274,
-        "lon": 137.9026,
-        "altitude_m": 10927.08,
-        "velocity_ms": 190.85
-      },
-      {
-        "icao24": "846444",
-        "callsign": "JAL320",
-        "origin_country": "Japan",
-        "lat": 33.9292,
-        "lon": 133.6617,
-        "altitude_m": 11734.8,
-        "velocity_ms": 307.45
-      },
-      {
-        "icao24": "75025c",
-        "callsign": "MAS70",
-        "origin_country": "Malaysia",
-        "lat": 32.3923,
-        "lon": 136.3101,
-        "altitude_m": 11894.82,
-        "velocity_ms": 292.57
-      },
-      {
-        "icao24": "872766",
-        "callsign": "ANA970",
-        "origin_country": "Japan",
-        "lat": 34.6349,
-        "lon": 138.1223,
-        "altitude_m": 8435.34,
-        "velocity_ms": 280.25
-      },
-      {
-        "icao24": "86e07a",
-        "callsign": "TZP686",
-        "origin_country": "Japan",
-        "lat": 37.0387,
-        "lon": 140.0042,
-        "altitude_m": 7048.5,
-        "velocity_ms": 245.7
-      },
-      {
-        "icao24": "8462c4",
-        "callsign": "FDA505",
-        "origin_country": "Japan",
-        "lat": 35.1282,
-        "lon": 133.4705,
+        "lat": 33.0388,
+        "lon": 135.1456,
         "altitude_m": 10058.4,
-        "velocity_ms": 232.43
+        "velocity_ms": 250.45
       },
       {
-        "icao24": "76cd46",
-        "callsign": "SIA32",
-        "origin_country": "Singapore",
-        "lat": 35.2609,
-        "lon": 144.7139,
-        "altitude_m": 11582.4,
-        "velocity_ms": 320.34
-      },
-      {
-        "icao24": "780d8f",
-        "callsign": "CAO1165",
-        "origin_country": "China",
-        "lat": 37.645,
-        "lon": 138.722,
-        "altitude_m": 9448.8,
-        "velocity_ms": 286.63
-      },
-      {
-        "icao24": "780d9f",
-        "callsign": "CES586",
-        "origin_country": "China",
-        "lat": 36.9103,
-        "lon": 136.6897,
-        "altitude_m": 10363.2,
-        "velocity_ms": 203.09
-      },
-      {
-        "icao24": "89907b",
-        "callsign": "EVA007",
-        "origin_country": "Taiwan",
-        "lat": 34.9041,
-        "lon": 134.9087,
-        "altitude_m": 11574.78,
-        "velocity_ms": 204.22
-      },
-      {
-        "icao24": "899095",
-        "callsign": "EVA115",
-        "origin_country": "Taiwan",
-        "lat": 40.3766,
-        "lon": 139.8488,
-        "altitude_m": 11574.78,
-        "velocity_ms": 232.92
-      },
-      {
-        "icao24": "899093",
-        "callsign": "EVA130",
-        "origin_country": "Taiwan",
-        "lat": 34.2218,
-        "lon": 134.9213,
-        "altitude_m": 1264.92,
-        "velocity_ms": 119.99
-      },
-      {
-        "icao24": "899027",
-        "callsign": "TTW261",
-        "origin_country": "Taiwan",
-        "lat": 35.2151,
-        "lon": 133.4818,
-        "altitude_m": 9738.36,
-        "velocity_ms": 198.81
-      },
-      {
-        "icao24": "899028",
-        "callsign": "TTW753",
-        "origin_country": "Taiwan",
-        "lat": 36.2699,
-        "lon": 139.1232,
-        "altitude_m": 8709.66,
-        "velocity_ms": 210.76
-      },
-      {
-        "icao24": "89901c",
-        "callsign": "CAL131",
-        "origin_country": "Taiwan",
-        "lat": 37.5719,
-        "lon": 136.2008,
-        "altitude_m": 10972.8,
-        "velocity_ms": 208.83
-      },
-      {
-        "icao24": "868b50",
-        "callsign": "ANA547",
+        "icao24": "872f7e",
+        "callsign": "ANA880",
         "origin_country": "Japan",
-        "lat": 34.3325,
-        "lon": 134.5868,
-        "altitude_m": 7452.36,
-        "velocity_ms": 210.62
+        "lat": 35.3612,
+        "lon": 139.8135,
+        "altitude_m": 952.5,
+        "velocity_ms": 103.61
+      },
+      {
+        "icao24": "84ceef",
+        "callsign": "JJP28",
+        "origin_country": "Japan",
+        "lat": 33.0717,
+        "lon": 135.4614,
+        "altitude_m": 10668.0,
+        "velocity_ms": 273.74
+      },
+      {
+        "icao24": "78005e",
+        "callsign": "CYZ205",
+        "origin_country": "China",
+        "lat": 34.222,
+        "lon": 134.8801,
+        "altitude_m": 1600.2,
+        "velocity_ms": 122.93
+      },
+      {
+        "icao24": "8880b5",
+        "callsign": "HVN316",
+        "origin_country": "Viet Nam",
+        "lat": 33.2935,
+        "lon": 139.2517,
+        "altitude_m": 10058.4,
+        "velocity_ms": 254.3
+      },
+      {
+        "icao24": "a69822",
+        "callsign": "DAL87",
+        "origin_country": "United States",
+        "lat": 36.4552,
+        "lon": 136.8499,
+        "altitude_m": 12192.0,
+        "velocity_ms": 209.53
+      },
+      {
+        "icao24": "76cef4",
+        "callsign": "SIA636",
+        "origin_country": "Singapore",
+        "lat": 33.1078,
+        "lon": 136.9286,
+        "altitude_m": 11887.2,
+        "velocity_ms": 284.58
+      },
+      {
+        "icao24": "ac297b",
+        "callsign": "FDX5924",
+        "origin_country": "United States",
+        "lat": 35.1093,
+        "lon": 140.6148,
+        "altitude_m": 9448.8,
+        "velocity_ms": 296.24
+      },
+      {
+        "icao24": "86e780",
+        "callsign": "JAL30",
+        "origin_country": "Japan",
+        "lat": 34.2227,
+        "lon": 135.4757,
+        "altitude_m": 12496.8,
+        "velocity_ms": 297.48
+      },
+      {
+        "icao24": "861b47",
+        "callsign": "ANA8518",
+        "origin_country": "Japan",
+        "lat": 33.2998,
+        "lon": 133.1475,
+        "altitude_m": 11277.6,
+        "velocity_ms": 275.88
+      },
+      {
+        "icao24": "4cac45",
+        "callsign": "MAA3228",
+        "origin_country": "Ireland",
+        "lat": 35.9737,
+        "lon": 134.6023,
+        "altitude_m": 10668.0,
+        "velocity_ms": 272.66
+      },
+      {
+        "icao24": "71be45",
+        "callsign": "AIH247",
+        "origin_country": "Republic of Korea",
+        "lat": 37.2874,
+        "lon": 136.5918,
+        "altitude_m": 10972.8,
+        "velocity_ms": 198.44
+      },
+      {
+        "icao24": "8682fc",
+        "callsign": "JAL36",
+        "origin_country": "Japan",
+        "lat": 34.7949,
+        "lon": 139.4736,
+        "altitude_m": 3505.2,
+        "velocity_ms": 175.08
+      },
+      {
+        "icao24": "861b8e",
+        "callsign": "JAL752",
+        "origin_country": "Japan",
+        "lat": 33.3694,
+        "lon": 133.7536,
+        "altitude_m": 11887.2,
+        "velocity_ms": 281.86
       }
     ],
     "iss": {
-      "lat": 45.489037951429,
-      "lon": 117.98103773469,
-      "altitude_km": 417.46365452532,
-      "timestamp": "2026-12-04T07:35:12+00:00",
-      "distance_km": 2128.5
+      "lat": -35.554485008682,
+      "lon": 9.2707199498818,
+      "altitude_km": 432.03158257863,
+      "timestamp": "2026-12-04T20:27:08+00:00",
+      "distance_km": 15589.4
     },
     "disasters": [
       {
-        "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+        "title": "Tropical Cyclone Xavier",
         "status": "open",
         "countries": [
-          "Wildfires"
+          "Severe Storms"
         ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26467",
-        "date": "2026-11-12T11:59:00Z",
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868",
+        "date": "2026-12-04T12:00:00Z",
         "in_country": false,
-        "lat": 48.402056,
-        "lon": -117.533129,
-        "distance_km": 7948.8
+        "lat": -11.2,
+        "lon": 171.5,
+        "distance_km": 6186.6
+      },
+      {
+        "title": "Tropical Cyclone Bertrand",
+        "status": "open",
+        "countries": [
+          "Severe Storms"
+        ],
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
+        "date": "2026-12-04T06:00:00Z",
+        "in_country": false,
+        "lat": -5.4,
+        "lon": 87.8,
+        "distance_km": 7080.7
       },
       {
         "title": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
@@ -953,6 +885,19 @@
         "lat": 47.122717,
         "lon": -114.752017,
         "distance_km": 8200.7
+      },
+      {
+        "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+        "status": "open",
+        "countries": [
+          "Wildfires"
+        ],
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
+        "date": "2026-12-01T10:16:00Z",
+        "in_country": false,
+        "lat": 42.936235,
+        "lon": -118.710841,
+        "distance_km": 8209.8
       },
       {
         "title": "Prescribed Fire STEELY MILL RX, El Dorado, California",
@@ -1005,32 +950,6 @@
         "lat": 42.9241779,
         "lon": -88.4829256,
         "distance_km": 10000.7
-      },
-      {
-        "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
-        "status": "open",
-        "countries": [
-          "Wildfires"
-        ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26793",
-        "date": "2026-11-24T08:15:00Z",
-        "in_country": false,
-        "lat": 42.8927838,
-        "lon": -88.5082286,
-        "distance_km": 10002.2
-      },
-      {
-        "title": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
-        "status": "open",
-        "countries": [
-          "Wildfires"
-        ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26468",
-        "date": "2026-11-12T09:20:00Z",
-        "in_country": false,
-        "lat": 34.49329,
-        "lon": -89.421184,
-        "distance_km": 10692.6
       }
     ],
     "risk": {
@@ -1074,7 +993,7 @@
     ]
   },
   {
-    "generated_at": "2026-12-04T07:35:14.308658+00:00",
+    "generated_at": "2026-12-04T20:27:11.559791+00:00",
     "place": {
       "name": "San Francisco",
       "lat": 37.7879363,
@@ -1085,445 +1004,405 @@
     },
     "radius_km": 600.0,
     "weather": {
-      "temp_c": 9.4,
-      "wind_kmh": 20.4,
+      "temp_c": 12.3,
+      "wind_kmh": 18.2,
       "precip_mm": 0.0,
-      "weather_code": 2,
-      "weather_text": "partly cloudy",
+      "weather_code": 0,
+      "weather_text": "clear",
       "next_6h_precip_mm": 0.0,
       "timezone": "America/Los_Angeles",
-      "is_day": false
+      "is_day": true
     },
     "quakes": [
       {
-        "mag": 2.54,
-        "place": "22 km WSW of Patterson, CA",
-        "lat": 37.3958320617676,
-        "lon": -121.355499267578,
-        "depth_km": -0.400000005960464,
-        "time_utc": "2026-12-03T16:15:57.750000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473186",
-        "distance_km": 102.4
+        "mag": 2.73,
+        "place": "3 km SE of Aromas, CA",
+        "lat": 36.8686676025391,
+        "lon": -121.619834899902,
+        "depth_km": 6.3899998664856,
+        "time_utc": "2026-12-04T19:29:29.830000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473696",
+        "distance_km": 123.7
       },
       {
-        "mag": 2.52,
-        "place": "9 km NW of Pinnacles, CA",
-        "lat": 36.5861663818359,
-        "lon": -121.217330932617,
-        "depth_km": 6.26999998092651,
-        "time_utc": "2026-12-03T19:36:53.170000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473291",
-        "distance_km": 170.2
-      },
-      {
-        "mag": 3.29,
-        "place": "43 km W of Petrolia, CA",
-        "lat": 40.3293342590332,
-        "lon": -124.790664672852,
-        "depth_km": 16.1000003814697,
-        "time_utc": "2026-12-03T14:57:34.100000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473151",
-        "distance_km": 349.5
-      },
-      {
-        "mag": 3.47,
-        "place": "47 km W of Petrolia, CA",
-        "lat": 40.3288345336914,
-        "lon": -124.841331481934,
-        "depth_km": 10.75,
-        "time_utc": "2026-12-03T15:22:19.830000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473166",
-        "distance_km": 352.1
-      },
-      {
-        "mag": 2.56,
-        "place": "7 km WSW of Manhattan Beach, CA",
-        "lat": 33.859,
-        "lon": -118.48483,
-        "depth_km": 11.34,
-        "time_utc": "2026-12-03T20:24:28.170000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584872",
-        "distance_km": 562.0
-      },
-      {
-        "mag": 4.01,
-        "place": "7 km WSW of Manhattan Beach, CA",
-        "lat": 33.84967,
-        "lon": -118.47667,
-        "depth_km": 12.7,
-        "time_utc": "2026-12-03T20:05:50.510000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824",
-        "distance_km": 563.2
+        "mag": 3.53,
+        "place": "15 km N of Hamilton City, CA",
+        "lat": 39.8793334960938,
+        "lon": -122.004165649414,
+        "depth_km": 24.1499996185303,
+        "time_utc": "2026-12-04T15:37:29.400000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75473631",
+        "distance_km": 235.2
       }
     ],
     "flights": [
       {
-        "icao24": "a6f23d",
-        "callsign": "DAL2919",
+        "icao24": "a4d86a",
+        "callsign": "LXJ411",
         "origin_country": "United States",
-        "lat": 37.9769,
-        "lon": -119.1137,
-        "altitude_m": 9745.98,
-        "velocity_ms": 205.26
+        "lat": 34.3201,
+        "lon": -116.6548,
+        "altitude_m": 13106.4,
+        "velocity_ms": 196.32
       },
       {
-        "icao24": "0d1234",
-        "callsign": "MXA1204",
+        "icao24": "a3ebd8",
+        "callsign": "N3517G",
+        "origin_country": "United States",
+        "lat": 34.1927,
+        "lon": -118.9543,
+        "altitude_m": 2278.38,
+        "velocity_ms": 76.65
+      },
+      {
+        "icao24": "a22233",
+        "callsign": "CXK312",
+        "origin_country": "United States",
+        "lat": 34.0949,
+        "lon": -117.2364,
+        "altitude_m": 457.2,
+        "velocity_ms": 36.77
+      },
+      {
+        "icao24": "a2355d",
+        "callsign": "SKW3946",
+        "origin_country": "United States",
+        "lat": 33.6583,
+        "lon": -118.4694,
+        "altitude_m": 6195.06,
+        "velocity_ms": 179.18
+      },
+      {
+        "icao24": "abf008",
+        "callsign": "SWA522",
+        "origin_country": "United States",
+        "lat": 32.6601,
+        "lon": -116.9706,
+        "altitude_m": 4335.78,
+        "velocity_ms": 225.96
+      },
+      {
+        "icao24": "ae1ff7",
+        "callsign": "G72232",
+        "origin_country": "United States",
+        "lat": 37.513,
+        "lon": -120.7635,
+        "altitude_m": 1181.1,
+        "velocity_ms": 42.35
+      },
+      {
+        "icao24": "a7124b",
+        "callsign": "N555DB",
+        "origin_country": "United States",
+        "lat": 33.9508,
+        "lon": -117.4358,
+        "altitude_m": 243.84,
+        "velocity_ms": 35.94
+      },
+      {
+        "icao24": "ad41cd",
+        "callsign": "SWA1733",
+        "origin_country": "United States",
+        "lat": 37.4956,
+        "lon": -119.0141,
+        "altitude_m": 11582.4,
+        "velocity_ms": 231.57
+      },
+      {
+        "icao24": "a8a82f",
+        "callsign": "QXE2242",
+        "origin_country": "United States",
+        "lat": 34.3871,
+        "lon": -117.5552,
+        "altitude_m": 5364.48,
+        "velocity_ms": 226.62
+      },
+      {
+        "icao24": "ab5d32",
+        "callsign": "N831MP",
+        "origin_country": "United States",
+        "lat": 38.1074,
+        "lon": -121.14,
+        "altitude_m": 2065.02,
+        "velocity_ms": 128.9
+      },
+      {
+        "icao24": "a091f0",
+        "callsign": "FFL1539",
+        "origin_country": "United States",
+        "lat": 36.1249,
+        "lon": -118.658,
+        "altitude_m": 4937.76,
+        "velocity_ms": 73.55
+      },
+      {
+        "icao24": "adfecf",
+        "callsign": "PAT489",
+        "origin_country": "United States",
+        "lat": 39.6044,
+        "lon": -121.9315,
+        "altitude_m": 7307.58,
+        "velocity_ms": 90.69
+      },
+      {
+        "icao24": "a2491b",
+        "callsign": "N2463S",
+        "origin_country": "United States",
+        "lat": 37.4914,
+        "lon": -122.2261,
+        "altitude_m": 182.88,
+        "velocity_ms": 38.59
+      },
+      {
+        "icao24": "a4b1e9",
+        "callsign": "N401SA",
+        "origin_country": "United States",
+        "lat": 38.3461,
+        "lon": -122.0437,
+        "altitude_m": 853.44,
+        "velocity_ms": 75.62
+      },
+      {
+        "icao24": "a36968",
+        "callsign": "N319MW",
+        "origin_country": "United States",
+        "lat": 32.6307,
+        "lon": -117.086,
+        "altitude_m": 228.6,
+        "velocity_ms": 37.84
+      },
+      {
+        "icao24": "ac7dd6",
+        "callsign": "SWA1226",
+        "origin_country": "United States",
+        "lat": 36.9051,
+        "lon": -120.0095,
+        "altitude_m": 10668.0,
+        "velocity_ms": 263.25
+      },
+      {
+        "icao24": "c07e62",
+        "callsign": "WJA1722",
+        "origin_country": "Canada",
+        "lat": 34.708,
+        "lon": -118.2238,
+        "altitude_m": 7010.4,
+        "velocity_ms": 231.56
+      },
+      {
+        "icao24": "a8462f",
+        "callsign": "N632LL",
+        "origin_country": "United States",
+        "lat": 34.2421,
+        "lon": -119.2589,
+        "altitude_m": 1005.84,
+        "velocity_ms": 63.31
+      },
+      {
+        "icao24": "a97932",
+        "callsign": "N7096L",
+        "origin_country": "United States",
+        "lat": 33.3539,
+        "lon": -117.0294,
+        "altitude_m": 998.22,
+        "velocity_ms": 45.33
+      },
+      {
+        "icao24": "0d10e4",
+        "callsign": "VOI1821",
         "origin_country": "Mexico",
-        "lat": 32.5341,
-        "lon": -116.919,
-        "altitude_m": 281.94,
-        "velocity_ms": 73.37
+        "lat": 33.3996,
+        "lon": -117.8673,
+        "altitude_m": 10050.78,
+        "velocity_ms": 247.11
       },
       {
-        "icao24": "ab048d",
-        "callsign": "DAL398",
-        "origin_country": "United States",
-        "lat": 33.9082,
-        "lon": -116.8349,
+        "icao24": "3c4b26",
+        "callsign": "DLH456",
+        "origin_country": "Germany",
+        "lat": 38.8998,
+        "lon": -118.9622,
         "altitude_m": 11277.6,
-        "velocity_ms": 291.1
+        "velocity_ms": 264.67
+      },
+      {
+        "icao24": "a4503d",
+        "callsign": "DAL2508",
+        "origin_country": "United States",
+        "lat": 41.1589,
+        "lon": -120.1382,
+        "altitude_m": 11582.4,
+        "velocity_ms": 224.28
+      },
+      {
+        "icao24": "a2ce05",
+        "callsign": "ASA613",
+        "origin_country": "United States",
+        "lat": 37.6282,
+        "lon": -121.0005,
+        "altitude_m": 5882.64,
+        "velocity_ms": 158.07
+      },
+      {
+        "icao24": "a368ab",
+        "callsign": "N319EG",
+        "origin_country": "United States",
+        "lat": 33.6916,
+        "lon": -117.1792,
+        "altitude_m": 2103.12,
+        "velocity_ms": 59.27
+      },
+      {
+        "icao24": "a45072",
+        "callsign": "DAL2769",
+        "origin_country": "United States",
+        "lat": 34.0258,
+        "lon": -118.3652,
+        "altitude_m": 1638.3,
+        "velocity_ms": 118.35
+      },
+      {
+        "icao24": "a9c95a",
+        "callsign": "N73GT",
+        "origin_country": "United States",
+        "lat": 39.5076,
+        "lon": -121.9479,
+        "altitude_m": 1706.88,
+        "velocity_ms": 58.47
+      },
+      {
+        "icao24": "ad5711",
+        "callsign": "N959LA",
+        "origin_country": "United States",
+        "lat": 33.9215,
+        "lon": -118.1247,
+        "altitude_m": 198.12,
+        "velocity_ms": 71.63
+      },
+      {
+        "icao24": "a248f5",
+        "callsign": "N2462P",
+        "origin_country": "United States",
+        "lat": 33.1628,
+        "lon": -117.065,
+        "altitude_m": 952.5,
+        "velocity_ms": 70.9
+      },
+      {
+        "icao24": "a4b2c7",
+        "callsign": "N4010Y",
+        "origin_country": "United States",
+        "lat": 33.187,
+        "lon": -117.0743,
+        "altitude_m": 1051.56,
+        "velocity_ms": 56.27
+      },
+      {
+        "icao24": "a26b80",
+        "callsign": "EJA255",
+        "origin_country": "United States",
+        "lat": 33.001,
+        "lon": -117.6313,
+        "altitude_m": 3017.52,
+        "velocity_ms": 156.39
       },
       {
         "icao24": "a618f5",
         "callsign": "EJA492",
         "origin_country": "United States",
-        "lat": 36.991,
-        "lon": -120.4488,
-        "altitude_m": 9517.38,
-        "velocity_ms": 195.78
+        "lat": 35.391,
+        "lon": -119.1401,
+        "altitude_m": 8229.6,
+        "velocity_ms": 266.94
       },
       {
-        "icao24": "0d112e",
-        "callsign": "AMX665",
-        "origin_country": "Mexico",
-        "lat": 32.9366,
-        "lon": -115.7692,
+        "icao24": "a1f10d",
+        "callsign": "N224ND",
+        "origin_country": "United States",
+        "lat": 37.879,
+        "lon": -120.9724,
+        "altitude_m": 1188.72,
+        "velocity_ms": 50.12
+      },
+      {
+        "icao24": "a5d2d4",
+        "callsign": "UAL1924",
+        "origin_country": "United States",
+        "lat": 37.628,
+        "lon": -119.7624,
+        "altitude_m": 10782.3,
+        "velocity_ms": 215.28
+      },
+      {
+        "icao24": "a22432",
+        "callsign": "N237TH",
+        "origin_country": "United States",
+        "lat": 34.7613,
+        "lon": -120.3268,
+        "altitude_m": 1920.24,
+        "velocity_ms": 41.24
+      },
+      {
+        "icao24": "abae0a",
+        "callsign": "N8514Y",
+        "origin_country": "United States",
+        "lat": 37.6918,
+        "lon": -121.6504,
+        "altitude_m": 762.0,
+        "velocity_ms": 56.08
+      },
+      {
+        "icao24": "abaaa8",
+        "callsign": "SWA1838",
+        "origin_country": "United States",
+        "lat": 37.7454,
+        "lon": -122.0045,
+        "altitude_m": 1455.42,
+        "velocity_ms": 119.64
+      },
+      {
+        "icao24": "ac210e",
+        "callsign": "SWA864",
+        "origin_country": "United States",
+        "lat": 35.4245,
+        "lon": -116.0584,
         "altitude_m": 11277.6,
-        "velocity_ms": 257.83
+        "velocity_ms": 264.38
       },
       {
-        "icao24": "ac7aa9",
-        "callsign": "DAL769",
+        "icao24": "a2201b",
+        "callsign": "N236PM",
         "origin_country": "United States",
-        "lat": 38.6849,
-        "lon": -120.4726,
-        "altitude_m": 6217.92,
-        "velocity_ms": 203.71
+        "lat": 32.9961,
+        "lon": -117.2843,
+        "altitude_m": 1752.6,
+        "velocity_ms": 66.27
       },
       {
-        "icao24": "accb1f",
-        "callsign": "UPS9801",
+        "icao24": "a23378",
+        "callsign": "N2408J",
         "origin_country": "United States",
-        "lat": 42.9407,
-        "lon": -120.872,
-        "altitude_m": 11894.82,
-        "velocity_ms": 239.78
+        "lat": 38.4616,
+        "lon": -121.3397,
+        "altitude_m": 457.2,
+        "velocity_ms": 44.27
       },
       {
-        "icao24": "ad9b94",
-        "callsign": "SKW6096",
+        "icao24": "a7ccce",
+        "callsign": "SKW5660",
         "origin_country": "United States",
-        "lat": 37.5399,
-        "lon": -122.1825,
-        "altitude_m": 944.88,
-        "velocity_ms": 87.46
-      },
-      {
-        "icao24": "a2cb9e",
-        "callsign": "UAL820",
-        "origin_country": "United States",
-        "lat": 33.9173,
-        "lon": -118.7197,
-        "altitude_m": 2804.16,
-        "velocity_ms": 136.33
-      },
-      {
-        "icao24": "a12711",
-        "callsign": "UAL1925",
-        "origin_country": "United States",
-        "lat": 38.8052,
-        "lon": -116.5516,
-        "altitude_m": 11277.6,
-        "velocity_ms": 265.67
-      },
-      {
-        "icao24": "a0f428",
-        "callsign": "UAL218",
-        "origin_country": "United States",
-        "lat": 33.6479,
-        "lon": -119.5948,
-        "altitude_m": 11879.58,
-        "velocity_ms": 298.84
-      },
-      {
-        "icao24": "a748ec",
-        "callsign": "LXJ569",
-        "origin_country": "United States",
-        "lat": 35.7262,
-        "lon": -120.4944,
-        "altitude_m": 9441.18,
-        "velocity_ms": 259.53
-      },
-      {
-        "icao24": "a0f46f",
-        "callsign": "DAL752",
-        "origin_country": "United States",
-        "lat": 34.0219,
-        "lon": -117.7035,
-        "altitude_m": 3147.06,
-        "velocity_ms": 139.47
-      },
-      {
-        "icao24": "a12796",
-        "callsign": "UAL2080",
-        "origin_country": "United States",
-        "lat": 38.2604,
-        "lon": -119.2807,
-        "altitude_m": 10668.0,
-        "velocity_ms": 270.06
-      },
-      {
-        "icao24": "a3c9c5",
-        "callsign": "AAL1781",
-        "origin_country": "United States",
-        "lat": 38.9425,
-        "lon": -121.1935,
-        "altitude_m": 1965.96,
-        "velocity_ms": 122.5
-      },
-      {
-        "icao24": "a5d623",
-        "callsign": "UAL1389",
-        "origin_country": "United States",
-        "lat": 36.4983,
-        "lon": -122.1926,
-        "altitude_m": 8061.96,
-        "velocity_ms": 272.1
-      },
-      {
-        "icao24": "adde95",
-        "callsign": "JBU2724",
-        "origin_country": "United States",
-        "lat": 33.7473,
-        "lon": -117.1935,
-        "altitude_m": 6332.22,
-        "velocity_ms": 266.6
-      },
-      {
-        "icao24": "780a17",
-        "callsign": "CPA873",
-        "origin_country": "China",
-        "lat": 39.0881,
-        "lon": -123.8366,
-        "altitude_m": 9144.0,
-        "velocity_ms": 206.92
-      },
-      {
-        "icao24": "a0817c",
-        "callsign": "UAL2482",
-        "origin_country": "United States",
-        "lat": 38.4152,
-        "lon": -118.3549,
-        "altitude_m": 11277.6,
-        "velocity_ms": 268.77
-      },
-      {
-        "icao24": "a14c53",
-        "callsign": "FDX1803",
-        "origin_country": "United States",
-        "lat": 35.5225,
-        "lon": -119.4268,
-        "altitude_m": 9151.62,
-        "velocity_ms": 225.67
-      },
-      {
-        "icao24": "a1f0d8",
-        "callsign": "N224LA",
-        "origin_country": "United States",
-        "lat": 34.0917,
-        "lon": -118.3059,
-        "altitude_m": 541.02,
-        "velocity_ms": 37.41
-      },
-      {
-        "icao24": "76cd48",
-        "callsign": "SIA37",
-        "origin_country": "Singapore",
-        "lat": 37.2529,
-        "lon": -127.0829,
-        "altitude_m": 10363.2,
-        "velocity_ms": 224.74
-      },
-      {
-        "icao24": "a71612",
-        "callsign": "DAL495",
-        "origin_country": "United States",
-        "lat": 38.3353,
-        "lon": -118.7338,
-        "altitude_m": 10058.4,
-        "velocity_ms": 265.65
-      },
-      {
-        "icao24": "a32ff6",
-        "callsign": "AAL1684",
-        "origin_country": "United States",
-        "lat": 37.1589,
-        "lon": -117.1444,
-        "altitude_m": 10972.8,
-        "velocity_ms": 227.33
-      },
-      {
-        "icao24": "899022",
-        "callsign": "CAL023",
-        "origin_country": "Taiwan",
-        "lat": 37.1596,
-        "lon": -119.775,
-        "altitude_m": 10690.86,
-        "velocity_ms": 245.61
-      },
-      {
-        "icao24": "a13386",
-        "callsign": "DAL670",
-        "origin_country": "United States",
-        "lat": 38.3769,
-        "lon": -121.3235,
-        "altitude_m": 8625.84,
-        "velocity_ms": 249.11
-      },
-      {
-        "icao24": "a37347",
-        "callsign": "AAY68",
-        "origin_country": "United States",
-        "lat": 36.9043,
-        "lon": -117.3278,
-        "altitude_m": 9044.94,
-        "velocity_ms": 237.48
-      },
-      {
-        "icao24": "7800eb",
-        "callsign": "CSG2509",
-        "origin_country": "China",
-        "lat": 37.9567,
-        "lon": -125.1208,
-        "altitude_m": 10058.4,
-        "velocity_ms": 285.03
-      },
-      {
-        "icao24": "aca362",
-        "callsign": "N913SB",
-        "origin_country": "United States",
-        "lat": 35.7673,
-        "lon": -119.2723,
-        "altitude_m": 6705.6,
-        "velocity_ms": 122.06
-      },
-      {
-        "icao24": "a31e37",
-        "callsign": "PD50",
-        "origin_country": "United States",
-        "lat": 34.0777,
-        "lon": -117.6698,
-        "altitude_m": 548.64,
-        "velocity_ms": 35.04
-      },
-      {
-        "icao24": "a80cce",
-        "callsign": "DAL685",
-        "origin_country": "United States",
-        "lat": 33.0096,
-        "lon": -116.5762,
-        "altitude_m": 3680.46,
-        "velocity_ms": 170.85
-      },
-      {
-        "icao24": "ad1cde",
-        "callsign": "JBU1833",
-        "origin_country": "United States",
-        "lat": 37.7895,
-        "lon": -119.9491,
-        "altitude_m": 9380.22,
-        "velocity_ms": 204.26
-      },
-      {
-        "icao24": "ae4fe4",
-        "callsign": "ST700",
-        "origin_country": "United States",
-        "lat": 32.6993,
-        "lon": -117.2103,
-        "altitude_m": -22.86,
-        "velocity_ms": 3.25
-      },
-      {
-        "icao24": "89912f",
-        "callsign": "SJX001",
-        "origin_country": "Taiwan",
-        "lat": 33.9182,
-        "lon": -118.9,
-        "altitude_m": 3246.12,
-        "velocity_ms": 154.53
-      },
-      {
-        "icao24": "a43f51",
-        "callsign": "DAL1091",
-        "origin_country": "United States",
-        "lat": 37.612,
-        "lon": -122.3534,
-        "altitude_m": -7.62,
-        "velocity_ms": 63.97
-      },
-      {
-        "icao24": "a13501",
-        "callsign": "AAL1005",
-        "origin_country": "United States",
-        "lat": 37.7877,
-        "lon": -119.6907,
-        "altitude_m": 10972.8,
-        "velocity_ms": 198.26
-      },
-      {
-        "icao24": "8990df",
-        "callsign": "EVA011",
-        "origin_country": "Taiwan",
-        "lat": 35.816,
-        "lon": -120.9734,
-        "altitude_m": 9144.0,
-        "velocity_ms": 226.22
-      },
-      {
-        "icao24": "8990f3",
-        "callsign": "CAL007",
-        "origin_country": "Taiwan",
-        "lat": 37.0468,
-        "lon": -121.0112,
-        "altitude_m": 10980.42,
-        "velocity_ms": 236.77
-      },
-      {
-        "icao24": "a0ceb3",
-        "callsign": "VJA151",
-        "origin_country": "United States",
-        "lat": 34.7319,
-        "lon": -117.5008,
-        "altitude_m": 5463.54,
-        "velocity_ms": 172.69
-      },
-      {
-        "icao24": "aabd7f",
-        "callsign": "UAL917",
-        "origin_country": "United States",
-        "lat": 35.9592,
-        "lon": -125.2137,
-        "altitude_m": 9144.0,
-        "velocity_ms": 239.36
+        "lat": 36.9673,
+        "lon": -121.959,
+        "altitude_m": 3931.92,
+        "velocity_ms": 130.19
       }
     ],
     "iss": {
-      "lat": 45.489037951429,
-      "lon": 117.98103773469,
-      "altitude_km": 417.46365452532,
-      "timestamp": "2026-12-04T07:35:12+00:00",
-      "distance_km": 8963.1
+      "lat": -35.554485008682,
+      "lon": 9.2707199498818,
+      "altitude_km": 432.03158257863,
+      "timestamp": "2026-12-04T20:27:08+00:00",
+      "distance_km": 15746.5
     },
     "disasters": [
       {
@@ -1538,6 +1417,19 @@
         "lat": 38.619383,
         "lon": -120.50025,
         "distance_km": 190.6
+      },
+      {
+        "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+        "status": "open",
+        "countries": [
+          "Wildfires"
+        ],
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26865",
+        "date": "2026-12-01T10:16:00Z",
+        "in_country": true,
+        "lat": 42.936235,
+        "lon": -118.710841,
+        "distance_km": 652.4
       },
       {
         "title": "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
@@ -1566,19 +1458,6 @@
         "distance_km": 1211.8
       },
       {
-        "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
-        "status": "open",
-        "countries": [
-          "Wildfires"
-        ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26467",
-        "date": "2026-11-12T11:59:00Z",
-        "in_country": true,
-        "lat": 48.402056,
-        "lon": -117.533129,
-        "distance_km": 1244.2
-      },
-      {
         "title": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
         "status": "open",
         "countries": [
@@ -1590,6 +1469,19 @@
         "lat": 28.762433,
         "lon": -95.80795,
         "distance_km": 2656.9
+      },
+      {
+        "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+        "status": "open",
+        "countries": [
+          "Wildfires"
+        ],
+        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26867",
+        "date": "2026-12-01T08:58:00Z",
+        "in_country": false,
+        "lat": 29.156017,
+        "lon": -95.249783,
+        "distance_km": 2683.7
       },
       {
         "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
@@ -1616,25 +1508,12 @@
         "lat": 42.9241779,
         "lon": -88.4829256,
         "distance_km": 2910.2
-      },
-      {
-        "title": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
-        "status": "open",
-        "countries": [
-          "Wildfires"
-        ],
-        "url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26572",
-        "date": "2026-11-18T08:47:00Z",
-        "in_country": false,
-        "lat": 43.0403647,
-        "lon": -88.3992015,
-        "distance_km": 2916.9
       }
     ],
     "risk": {
       "level": "MODERATE",
       "reasons": [
-        "M4.0 quake 563 km away (7 km WSW of Manhattan Beach, CA)",
+        "M3.5 quake 235 km away (15 km N of Hamilton City, CA)",
         "Nearby event: Prescribed Fire STEELY MILL RX, El Dorado, California",
         "Situational brief from public feeds \u2014 not an official warning"
       ]
